@@ -70,6 +70,14 @@ Add these arguments to your validator startup script:
     --expected-shred-version 41708 \
     --expected-bank-hash 4NuNyboT36pwwGJvMPZLreFqYpkbpBjX82nkt4AkJ9QT \
 
+### FireDancer
+
+For FireDancer, the same parameters are specified in the `fdctl` configuration:
+
+```toml
+wait_for_supermajority_at_slot = 361144649
+expected_shred_version = 41708
+expected_bank_hash = "4NuNyboT36pwwGJvMPZLreFqYpkbpBjX82nkt4AkJ9QT"   
 
 As it starts, the validator will load the snapshot for slot `361144649` and wait for 80% of the stake to come online before producing/validating new blocks.
 
