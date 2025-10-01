@@ -1,1 +1,1 @@
-Welcome to the agave wiki!
+Welcome to the Agave wiki!
